@@ -1,0 +1,9 @@
+{
+  "name": "RapidTaxi",
+  "description": "A modern, high-performance taxi application featuring separate driver and passenger dashboards, real-time tracking, AI assistance with Maps Grounding, and Integrated Chat.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera",
+    "microphone"
+  ]
+}
